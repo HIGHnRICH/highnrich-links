@@ -27,6 +27,9 @@ body { margin: 0; }
 .cover, .contact { background: var(--ink); color: var(--paper); }
 .cover {
   grid-column: 1 / -1;
+  background-image: linear-gradient(to bottom, #19161320 12%, #191613a8 100%), url("SocialMediaBanner-1.png");
+  background-position: center, 48% 24%;
+  background-size: cover;
   display: flex;
   align-items: flex-end;
   min-height: clamp(10rem, 32vw, 25rem);
@@ -43,6 +46,7 @@ body { margin: 0; }
 }
 h1, h2 { margin: 0; font-family: var(--display); font-weight: 400; line-height: 1.08; }
 h1 { font-size: clamp(2rem, 15vw, 12rem); font-size: clamp(2rem, 18cqw, 13rem); }
+h1 { text-shadow: 0 2px 20px #161411a0; }
 h1 span { color: var(--accent); }
 h2 { font-size: clamp(2rem, 5vw, 4.1rem); text-transform: uppercase; }
 .socials { background: var(--paper); }
@@ -75,5 +79,6 @@ li span { font-size: .875rem; }
 a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
 @media (max-width: 42rem) {
   .layout { width: calc(100% - 1.5rem); grid-template-columns: 1fr; }
+  .cover { min-height: clamp(13rem, 50vw, 20rem); }
   .contact { min-height: 10rem; }
 }
